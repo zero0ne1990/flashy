@@ -1,0 +1,6 @@
+# This repository only holds documentation. The program is published as a release download.
+*.exe
+*.cs
+*.csproj
+bin/
+obj/
